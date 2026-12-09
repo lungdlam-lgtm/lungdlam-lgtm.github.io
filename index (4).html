@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#040a1f">
+<title>Lungiselwe Dlamini</title>
+<meta name="description" content="MIS student at the University of Oklahoma from Eswatini. Student leader, golfer and builder with an eye on Africa.">
+<meta property="og:title" content="Lungiselwe Dlamini">
+<meta property="og:description" content="MIS student at the University of Oklahoma from Eswatini. Student leader, golfer and builder with an eye on Africa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#040a1f;--ink:#eef4ff;--mute:#9aa9cc;--line:rgba(150,190,255,.16);--serif:"Newsreader",Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.65 Inter,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.mono{font:500 .74rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.bar{display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px 16px;background:linear-gradient(90deg,#040a1f,#1a3a94 50%,#040a1f);text-align:center}
+.bar b{font-weight:600}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:16px 24px;border-radius:6px;background:rgba(255,255,255,.1);border:1px solid var(--line);color:var(--ink);text-decoration:none;font:500 .74rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;transition:background .3s,transform .3s var(--ease)}
+.btn:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+nav{position:sticky;top:14px;z-index:30;width:min(1120px,calc(100% - 24px));margin:14px auto 0;display:grid;grid-template-columns:2fr auto 3fr;align-items:center;padding:4px 10px;border-radius:14px;background:rgba(70,110,210,.34);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+nav div{display:flex}
+nav .l,nav .r{justify-content:space-evenly}
+nav a{padding:15px 22px;color:rgba(255,255,255,.8);text-decoration:none;font-size:.95rem;white-space:nowrap;transition:color .3s}
+nav a:hover,nav a.act{color:#fff}
+nav a.act::before{content:"";display:inline-block;width:6px;height:6px;margin-right:8px;border-radius:50%;background:#fff;vertical-align:middle}
+nav .logo{padding:15px 36px;font-weight:700;letter-spacing:.06em;color:#fff}
+.hero{position:relative;min-height:calc(100vh - 70px);display:grid;place-items:center;text-align:center;padding:150px 20px 130px;overflow:hidden;margin-top:-76px}
+.glow{position:absolute;left:-10%;right:-10%;bottom:-32%;height:92%;background:radial-gradient(45% 75% at 50% 100%,rgba(120,190,255,.95),rgba(35,85,215,.65) 38%,transparent 70%),radial-gradient(30% 80% at 18% 100%,rgba(20,55,200,.9),transparent 70%),radial-gradient(30% 80% at 82% 100%,rgba(20,55,200,.9),transparent 70%);filter:blur(22px);transform:translateX(var(--gx,0px));transition:transform 1.1s var(--ease)}
+#dots{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(#000 35%,transparent 90%);mask-image:linear-gradient(#000 35%,transparent 90%)}
+.hero .in{position:relative;z-index:1;max-width:980px}
+h1{font:300 clamp(2.6rem,7vw,5.8rem)/1.04 var(--serif);letter-spacing:-.035em}
+h1 em{color:#cfe4ff}
+.hero p{max-width:34em;margin:26px auto 36px;font-size:1.15rem;color:#cdd8f0}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+section{position:relative;padding:130px 22px}
+.wrap{max-width:1120px;margin:0 auto}
+.eyebrow{color:var(--mute);margin-bottom:24px}
+h2{font:300 clamp(2.2rem,5.5vw,4.2rem)/1.08 var(--serif);letter-spacing:-.03em;max-width:16em}
+.stmt{font:300 clamp(1.9rem,4.6vw,3.4rem)/1.18 var(--serif);letter-spacing:-.025em;max-width:21em}
+.stmt .w{opacity:.2;transition:opacity .45s}
+.stmt .w.lit{opacity:1}
+.lede{max-width:40em;color:#bfcbe6;margin-top:26px}
+.rv{opacity:0;transform:translateY(32px);filter:blur(8px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none;filter:none}
+.pn{background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(80,150,255,.3),transparent 60%),linear-gradient(180deg,#0f1f4d,#070b1a 78%);border:1px solid var(--line);border-radius:20px;position:relative;overflow:hidden}
+.dg{position:relative;display:block;flex:none;width:110px;height:110px;margin-bottom:auto;transform-origin:0 0;background-image:radial-gradient(circle,#d6e7ff 2.4px,transparent 3px);background-size:22px 22px;opacity:.85;transition:transform .8s var(--ease)}
+.pn .dg+*{margin-top:22px}
+.panels{display:flex;gap:14px;height:400px;margin-top:56px}
+.panels .pn{flex:1;min-width:0;padding:30px;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;transition:flex .7s var(--ease),border-color .3s}
+.panels .pn.on{flex:2.4;border-color:rgba(120,180,255,.6)}
+.panels .pn.on .dg{transform:scale(1.25) rotate(8deg)}
+.pn h3{font:400 1.55rem/1.2 var(--serif)}
+.pn p{color:var(--mute);max-height:0;opacity:0;overflow:hidden;transition:max-height .6s var(--ease),opacity .5s,margin .5s}
+.panels .pn.on p{max-height:240px;opacity:1;margin-top:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:52px}
+.cards .pn{padding:28px;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .5s var(--ease),border-color .3s}
+.cards .pn:hover{transform:translateY(-6px);border-color:rgba(120,180,255,.6)}
+.cards .pn:hover .dg{transform:scale(1.2) rotate(6deg)}
+.cards .pn p{max-height:none;opacity:1;margin-top:8px}
+.cards .pn .mono{color:#8dbbff;margin-bottom:12px}
+.cards.sm .pn{min-height:170px}
+.cards.sm .dg{width:44px;height:44px;background-size:11px 11px}
+.edu{margin-top:30px;padding:24px 28px;max-width:46em}
+.edu p{max-height:none;opacity:1;margin-top:6px}
+.seq{height:calc(var(--n,6)*62vh);margin-top:30px}
+.stk{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1.15fr 1fr;gap:6vw;align-items:center}
+.steps{position:relative;padding-left:44px}
+.steps::before{content:"";position:absolute;left:5px;top:0;bottom:0;width:1px;background:var(--line)}
+#mk{position:absolute;left:0;top:0;width:11px;height:11px;background:#fff;transition:top .6s var(--ease)}
+.st{padding:14px 0;opacity:.28;transition:opacity .5s}
+.st.on{opacity:1}
+.st .mono{color:var(--mute);margin-bottom:8px}
+.st h3{font:300 clamp(1.5rem,3vw,2.2rem)/1.15 var(--serif)}
+.st p{color:#cdd6ee;max-width:30em;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s var(--ease),opacity .5s,margin .5s}
+.st.on p{max-height:240px;opacity:1;margin-top:10px}
+.vis{container-type:inline-size;position:relative;max-height:68vh;aspect-ratio:1/1.05;padding:34px;display:flex;flex-direction:column;justify-content:flex-end;border-radius:22px;border:1px solid var(--line);overflow:hidden;background:radial-gradient(420px circle at 70% 20%,rgba(80,150,255,.32),transparent 60%),linear-gradient(180deg,#0f1f4d,#070b1a)}
+.vis::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.55) 1.5px,transparent 2px);background-size:26px 26px;-webkit-mask-image:radial-gradient(circle at 70% 25%,#000,transparent 65%);mask-image:radial-gradient(circle at 70% 25%,#000,transparent 65%);animation:drift 12s linear infinite}
+@keyframes drift{to{background-position:26px 26px}}
+#big{position:relative;font:300 2.6rem/1.05 var(--serif);font-size:min(4rem,12cqw);overflow-wrap:anywhere;letter-spacing:-.03em;transition:opacity .25s,transform .25s}
+#cap{position:relative;color:var(--mute);margin-top:14px}
+.stats{display:flex;gap:56px;flex-wrap:wrap;margin-top:50px}
+.stats b{display:block;font:300 3.6rem/1 var(--serif);letter-spacing:-.03em}
+.stats span{color:var(--mute);font-size:.9rem}
+.cards.sm h3{font-size:1.3rem}
+.cards.sm small{color:var(--mute);font-size:.95rem;line-height:1.5;margin-top:6px;display:block}
+.sub{font:300 clamp(1.6rem,3vw,2.2rem)/1.1 var(--serif);margin-top:70px}
+footer{padding:50px 22px 70px;text-align:center;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:820px){nav{grid-template-columns:1fr;overflow-x:auto}nav .logo{display:none}nav .l,nav .r{justify-content:flex-start}nav a{padding:14px 16px}.seq{height:auto}.stk{position:static;height:auto;display:block}.st{opacity:1}.st p{max-height:none;opacity:1;margin-top:10px}.vis,#mk{display:none}.panels{flex-direction:column;height:auto}.panels .pn{min-height:230px}.panels .pn p{max-height:none;opacity:1;margin-top:10px}section{padding:90px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none;filter:none}.stmt .w{opacity:1}}
+</style>
+</head>
+<body>
+<div class="bar"><b>NOW</b><span>Weekly golf recap videos, every Thursday</span><a class="btn" href="#projects">See projects &rarr;</a></div>
+<nav><div class="l"><a href="#about">About</a><a href="#resume">Resume</a></div><a class="logo" href="#top">LUNGI</a><div class="r"><a href="#projects">Projects</a><a href="#golf">Golf</a><a href="#africa-ai">AI in Africa</a></div></nav>
+
+<header class="hero" id="top">
+<div class="glow"></div><canvas id="dots"></canvas>
+<div class="in">
+<h1>Hi, I’m Lungi.<br><em>I make things run better.</em></h1>
+<p>Management Information Systems student at the University of Oklahoma, from Eswatini. Student leader, golfer and builder.</p>
+<div class="btns"><a class="btn" href="#resume">See my resume &rarr;</a><a class="btn" href="#golf">What’s in my bag</a></div>
+</div>
+</header>
+
+<section id="about"><div class="wrap">
+<div class="eyebrow mono rv">About</div>
+<p class="stmt">I study Management Information Systems at the University of Oklahoma. I like fixing how things run, and I want to help other people reach their potential.</p>
+<div class="panels rv">
+<div class="pn"><i class="dg"></i><h3>Where I’m from</h3><p>Eswatini. I’ve spent roughly eight years in the UWC movement, beginning at UWCSA, and it shaped how I work with people from everywhere.</p></div>
+<div class="pn"><i class="dg"></i><h3>On campus</h3><p>President of the Association of Southern African Students, business district representative in Student Congress, executive team of the Campus Activities Council, and a Community Assistant.</p></div>
+<div class="pn"><i class="dg"></i><h3>Off campus</h3><p>I play golf off a 6 handicap, make plans for sports media in Africa, and keep looking for systems that can run twice as well.</p></div>
+</div>
+</div></section>
+
+<section id="resume"><div class="wrap">
+<div class="eyebrow mono rv">Resume</div>
+<h2 class="rv">Where I’ve led and built.</h2>
+<div class="pn edu rv"><h3>University of Oklahoma</h3><p>Management Information Systems, Michael F. Price College of Business. Coursework and tools include Excel PivotTables and dashboards, Python and process flowcharts.</p></div>
+<div class="seq" style="--n:6"><div class="stk">
+<div class="steps"><i id="mk"></i>
+<div class="st"><div class="mono">Since Sep 2025</div><h3>President, ASAS</h3><p data-big="2× turnout" data-cap="Events that reached beyond the region">OU Association of Southern African Students. I coordinate 6+ events at once. When engagement dropped, I talked to members, moved events closer to campus and started Instagram videos with our outreach officer and events coordinator.</p></div>
+<div class="st"><div class="mono">Since Sep 2026</div><h3>Undergraduate Student Congress</h3><p data-big="Ways &amp; Means" data-cap="Business district representative">I help decide how student organization funding is allocated. I reviewed a medical org’s budget and argued for a revision, and the committee raised its allocation so it could buy long-term equipment.</p></div>
+<div class="st"><div class="mono">Since Sep 2026</div><h3>Campus Activities Council</h3><p data-big="Community" data-cap="Community Engagement Branch">Executive team member, helping plan campus programming that brings students together.</p></div>
+<div class="st"><div class="mono">University of Oklahoma</div><h3>Community Assistant</h3><p data-big="Roompact + StarRez" data-cap="Front desk operations">I run the front desk: move-ins, move-outs and access cards. I close out each shift and double-check my logs before I submit them.</p></div>
+<div class="st"><div class="mono">Internship</div><h3>Inyatsi</h3><p data-big="400 → 800 m/day" data-cap="Pipelaying output">In month three I built a system that doubled pipelaying from 400 to 800 metres a day.</p></div>
+<div class="st"><div class="mono">About eight years</div><h3>UWC movement</h3><p data-big="8 years" data-cap="Beginning at UWCSA">Long-running involvement in a community that taught me to lead across cultures.</p></div>
+</div>
+<div class="vis"><div id="big">2× turnout</div><div id="cap" class="mono">Events that reached beyond the region</div></div>
+</div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="eyebrow mono rv">Projects</div>
+<h2 class="rv">What I’m working on.</h2>
+<div class="cards">
+<div class="pn rv"><i class="dg"></i><div class="mono">Weekly</div><h3>Golf recap videos</h3><p>A video every Thursday on what’s happening across the Sunshine Tour, DP World Tour and PGA Tour.</p></div>
+<div class="pn rv" style="--d:.1s"><i class="dg"></i><div class="mono">Planning</div><h3>Sports and culture media for Africa</h3><p>A Barstool-style media company launching in South Africa, built around a local on-camera face.</p></div>
+<div class="pn rv" style="--d:.2s"><i class="dg"></i><div class="mono">Researching</div><h3>Golf simulator studio, Eswatini</h3><p>A feasibility study with a full financial model. It points to pre-sold memberships plus corporate and league bookings as the core revenue.</p></div>
+</div>
+</div></section>
+
+<section id="golf"><div class="wrap">
+<div class="eyebrow mono rv">Golf</div>
+<p class="stmt">Southern Africa has plenty of players good enough to compete anywhere, and too few pathways to prove it.</p>
+<p class="lede rv">I picked up the game three years ago with three hand-me-down clubs from my uncle in Eswatini. Since then I’ve played competitions in Botswana, Eswatini and South Africa, and built a full set here in Oklahoma. I want to work in golf, and I’m watching where the game is heading on data, from the ball rollback to what AI will do to club design. The people who understand those numbers will help shape the sport.</p>
+<div class="stats">
+<div class="rv"><b data-n="6">0</b><span>handicap</span></div>
+<div class="rv" style="--d:.1s"><b data-n="280">0</b><span>yards, driver</span></div>
+<div class="rv" style="--d:.2s"><b data-n="175">0</b><span>yards, 7 iron</span></div>
+<div class="rv" style="--d:.3s"><b data-n="150">0</b><span>yards, 9 iron</span></div>
+</div>
+<h3 class="sub rv">What’s in my bag</h3>
+<div class="cards sm">
+<div class="pn rv"><i class="dg"></i><h3>Driver</h3><small>Callaway Elyte TD, 10.5 degrees, Mitsubishi Tensei AV Blue 65</small></div>
+<div class="pn rv" style="--d:.05s"><i class="dg"></i><h3>3 iron</h3><small>718 TMB</small></div>
+<div class="pn rv" style="--d:.1s"><i class="dg"></i><h3>Irons, 4 to 9</h3><small>Titleist T100</small></div>
+<div class="pn rv" style="--d:.15s"><i class="dg"></i><h3>Wedges</h3><small>Vokey SM9 in 48, 54 and 60 degrees</small></div>
+<div class="pn rv" style="--d:.2s"><i class="dg"></i><h3>Putter</h3><small>Odyssey Ai-ONE Jailbird Mini Versa 90 CH, 35 inch</small></div>
+<div class="pn rv" style="--d:.25s"><i class="dg"></i><h3>Next up</h3><small>A 3 wood and a 5 wood, for tiny Swazi greens and long American par 5s</small></div>
+</div>
+</div></section>
+
+<section id="africa-ai"><div class="wrap">
+<div class="eyebrow mono rv">AI in Africa</div>
+<p class="stmt">Africa skipped landlines and went straight to mobile money. I expect AI to follow the same path: built for local problems and delivered on the phones people already carry.</p>
+<div class="panels rv">
+<div class="pn"><i class="dg"></i><h3>Where it helps first</h3><p>Tools that help small businesses run better, teach in more languages and make financial services easier to reach.</p></div>
+<div class="pn"><i class="dg"></i><h3>What has to be true</h3><p>It has to work on patchy data and affordable devices, speak local languages and earn trust before it asks for scale.</p></div>
+<div class="pn"><i class="dg"></i><h3>Where I come in</h3><p>I study information systems and I’ve seen one well-built system double a crew’s output. I want to build that kind of leverage for businesses across Southern Africa.</p></div>
+</div>
+</div></section>
+
+<footer class="mono">© 2026 Lungiselwe Dlamini</footer>
+
+<script>
+(()=>{
+const $=(s,r=document)=>[...r.querySelectorAll(s)],rm=matchMedia('(prefers-reduced-motion: reduce)').matches,clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+$('.stmt').forEach(el=>{el.innerHTML=el.textContent.trim().split(/\s+/).map(w=>'<span class="w">'+w+'</span>').join(' ')});
+
+function count(el,n){if(rm){el.textContent=n;return}const t0=performance.now();(function f(t){const p=clamp((t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io.unobserve(t);const b=t.querySelector('[data-n]');if(b)count(b,+b.dataset.n)}),{threshold:.15});
+$('.rv').forEach(el=>io.observe(el));
+
+const stm=$('.stmt'),seq=$('.seq')[0],sts=$('.st'),big=$('#big')[0],cap=$('#cap')[0],mk=$('#mk')[0],hero=$('.hero .in')[0],secs=$('section[id]'),links=$('nav a[href^="#"]');let cur=-1;
+function setStep(i){cur=i;sts.forEach((s,k)=>s.classList.toggle('on',k===i));mk.style.top=(sts[i].offsetTop+20)+'px';const p=sts[i].querySelector('p');big.style.opacity=0;big.style.transform='translateY(10px)';setTimeout(()=>{big.innerHTML=p.dataset.big;cap.textContent=p.dataset.cap;big.style.opacity=1;big.style.transform='none'},200)}
+function onScroll(){
+  const vh=innerHeight,y=scrollY;
+  stm.forEach(el=>{const r=el.getBoundingClientRect(),p=clamp((vh*.85-r.top)/(vh*.55)),ws=el.children;for(let i=0;i<ws.length;i++)ws[i].classList.toggle('lit',rm||i<p*ws.length*1.05)});
+  if(hero&&!rm){const p=clamp(y/vh);hero.style.transform='translateY('+p*60+'px)';hero.style.opacity=1-p*1.1}
+  if(seq&&innerWidth>820){const r=seq.getBoundingClientRect(),p=clamp(-r.top/(r.height-vh)),i=Math.min(sts.length-1,Math.floor(p*sts.length));if(i!==cur)setStep(i)}
+  let a='';secs.forEach(s=>{if(s.getBoundingClientRect().top<vh*.4)a=s.id});links.forEach(l=>l.classList.toggle('act',l.hash==='#'+a));
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+
+$('.panels').forEach(g=>{const ps=[...g.children],set=p=>ps.forEach(q=>q.classList.toggle('on',q===p));set(ps[0]);ps.forEach(p=>{p.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')set(p)});p.addEventListener('click',()=>set(p))})});
+
+const cv=$('#dots')[0],cx=cv.getContext('2d');let W,H,pts=[],px=-999,py=-999,vis=true;
+function size(){const d=devicePixelRatio||1;W=cv.offsetWidth;H=cv.offsetHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);pts=[];for(let y=16;y<H;y+=30)for(let x=16;x<W;x+=30)pts.push([x,y])}
+function draw(t){
+  if(vis){const b=cv.getBoundingClientRect(),mx=px-b.left,my=py-b.top;cx.clearRect(0,0,W,H);
+    for(const q of pts){const dx=q[0]-mx,dy=q[1]-my,d=Math.hypot(dx,dy)||1,f=Math.max(0,1-d/220),x=q[0]+dx/d*f*16,y=q[1]+dy/d*f*16,a=.12+f*.7+.05*Math.sin(t/900+q[0]/80+q[1]/80);
+      cx.fillStyle='rgba(185,212,255,'+a.toFixed(3)+')';cx.beginPath();cx.arc(x,y,1+f*2.6,0,6.283);cx.fill()}}
+  if(!rm)requestAnimationFrame(draw);
+}
+size();addEventListener('resize',size);new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(cv);requestAnimationFrame(draw);
+
+addEventListener('pointermove',e=>{
+  px=e.clientX;py=e.clientY;
+  const c=e.target.closest&&e.target.closest('.pn');
+  if(c){const b=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-b.left)+'px');c.style.setProperty('--my',(e.clientY-b.top)+'px')}
+  if(!rm)document.documentElement.style.setProperty('--gx',((e.clientX/innerWidth-.5)*120)+'px');
+},{passive:true});
+})();
+</script>
+</body>
+</html>
